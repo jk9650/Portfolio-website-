@@ -1,0 +1,38 @@
+ body {
+            scroll-behavior: smooth;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 90vh;
+            background-image: url(bg-image.png);
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        /* PROJECT CARDS */
+        .project-card:hover {
+            transform: translateY(-6px);
+            transition: 0.3s;
+        }
+      
+
+        #about img {
+    max-height: 350px;
+    object-fit: cover;
+}
+.skill-card {
+    border: none;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
